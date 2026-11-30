@@ -1233,7 +1233,7 @@ export class NyxDomeController {
   isPlayerStill(): boolean {
     return (
       (this.mode === 'grounded' || this.mode === 'floating') &&
-      this.velocity.length() < 3.55 &&
+      this.velocity.length() < 7.5 &&
       !this.attackHeld &&
       !this.dashHeld &&
       !this.gpAttackHeld &&
