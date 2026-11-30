@@ -76,7 +76,7 @@ const CELL_SCATTER_MAX_SEC = 2.5;
 /** Segundos fuera de vista que cortan la dispersión (s). */
 const CELL_SCATTER_UNSEEN_SEC = 0.35;
 /** Daño del lunge al contacto (HP). */
-const CELL_LUNGE_DAMAGE = 8;
+const CELL_LUNGE_DAMAGE = 7;
 /** Radio de contacto del cuerpo de Nyx para el lunge (m). */
 const CELL_PLAYER_CONTACT = 1.6;
 /** Token del enjambre: espera entre lunges de células distintas (s). */

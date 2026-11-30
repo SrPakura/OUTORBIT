@@ -96,7 +96,7 @@ export const ACTIVE_SKILLS_CATALOG: Readonly<Record<ActiveSkillId, ActiveSkillDe
     id: 'repulse_push',
     name: 'Empuje',
     rarity: 'common',
-    edenCost: 18,
+    edenCost: 15,
     cooldown: 7,
     maxLevel: 5,
     description:
@@ -118,7 +118,7 @@ export const ACTIVE_SKILLS_CATALOG: Readonly<Record<ActiveSkillId, ActiveSkillDe
     id: 'attraction_well',
     name: 'Pozo de Atracción',
     rarity: 'common',
-    edenCost: 27,
+    edenCost: 20,
     cooldown: 10,
     maxLevel: 3,
     description:
@@ -129,7 +129,7 @@ export const ACTIVE_SKILLS_CATALOG: Readonly<Record<ActiveSkillId, ActiveSkillDe
     id: 'bounce_horizon',
     name: 'Horizonte de Rebote',
     rarity: 'epic',
-    edenCost: 33,
+    edenCost: 30,
     cooldown: 8,
     maxLevel: 3,
     description:
@@ -140,7 +140,7 @@ export const ACTIVE_SKILLS_CATALOG: Readonly<Record<ActiveSkillId, ActiveSkillDe
     id: 'black_hole',
     name: 'Agujero Negro',
     rarity: 'epic',
-    edenCost: 45,
+    edenCost: 35,
     cooldown: 16,
     maxLevel: 3,
     description:
@@ -151,7 +151,7 @@ export const ACTIVE_SKILLS_CATALOG: Readonly<Record<ActiveSkillId, ActiveSkillDe
     id: 'implosion',
     name: 'Implosión',
     rarity: 'legendary',
-    edenCost: 68,
+    edenCost: 60,
     cooldown: 25,
     maxLevel: 1,
     description:

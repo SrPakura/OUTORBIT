@@ -84,7 +84,7 @@ const KRONOS_WHIP_RANGE = 12.0;
 const KRONOS_WHIP_WINDUP_SEC = 0.35;
 const KRONOS_WHIP_STRIKE_SEC = 0.26;
 const KRONOS_WHIP_SETTLE_SEC = 0.32;
-const KRONOS_WHIP_DAMAGE = 18;
+const KRONOS_WHIP_DAMAGE = 15.75;
 const KRONOS_WHIP_PUSH_SPEED = 50.0;
 const KRONOS_WHIP_HIT_RADIUS = 4.6;
 const KRONOS_WHIP_RECOVER_SEC = 2.0; // Fallo: ventana de castigo de 2 s.
@@ -96,7 +96,7 @@ const KRONOS_PORTAL1_AHEAD = 18.0; // Portal 1 delante de la trayectoria (m).
 const KRONOS_PORTAL2_BEHIND = 22.0; // Portal 2 justo detrás de Nyx (m).
 const KRONOS_PORTAL_T_OPEN_P2 = 0.5; // t = 0.5 s: se abre el Portal 2.
 const KRONOS_PORTAL_T_EXIT = 0.7; // t = 0.7 s: salida a ultra velocidad.
-const KRONOS_BITE_DAMAGE = 24;
+const KRONOS_BITE_DAMAGE = 21;
 const KRONOS_BITE_PUSH_SPEED = 32.0;
 const KRONOS_BITE_JAW_OPEN_RAD = 0.95;
 const KRONOS_BITE_JAW_SNAP_SEC = 0.08; // Cierre de golpe: -0.95 rad -> 0.
@@ -106,7 +106,7 @@ const KRONOS_PORTAL_COOLDOWN = 8.0;
 
 // --- Fase 4: Destrucción (supervivencia de 60 s) ---
 const KRONOS_PHASE4_TOTAL_SEC = 60.0;
-const KRONOS_COSMOS_DAMAGE = 16; // cosmos_fusion: impacto automático directo.
+const KRONOS_COSMOS_DAMAGE = 14; // cosmos_fusion: impacto automático directo.
 const KRONOS_COSMOS_WINDUP_SEC = 0.3;
 const KRONOS_SUPERNOVA_SEC = 1.2; // Convulsión segmento a segmento final.
 const KRONOS_STAR_INVULN_SEC = 0.5; // Invulnerabilidad de transición por rotura.

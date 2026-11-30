@@ -295,7 +295,7 @@ const OCTOPUS_MAX_Y = 42.0; // Altura máxima de la banda libre.
 const OCTOPUS_SHOOT_INTERVAL = 3.0; // s entre bolas base.
 const OCTOPUS_BALL_INIT_SPEED = 30.0; // m/s iniciales hacia Nyx.
 const OCTOPUS_BALL_DECEL = 1.0; // m/s² de deceleración constante.
-const OCTOPUS_BALL_DAMAGE = 8; // HP de daño directo al impacto.
+const OCTOPUS_BALL_DAMAGE = 7; // HP de daño directo al impacto.
 const OCTOPUS_SHOOT_CLIP_SEC = 0.5; // Duración estimada de octopus_shoot_ball.
 // Ataque 2 — Bola Gigante de Dispersión (cada 20.0 s).
 const OCTOPUS_GIANT_CHARGE_SEC = 20.0; // Barra interna de energía.
@@ -336,9 +336,9 @@ const CRAB_LASER_AIM_COLOR = 0xff1622;
 const CRAB_LASER_FIRE_COLOR = 0xff5a2a;
 // Detonación kamikaze: anillos de daño (0-3 / 3.1-5 / 5.1-10 m).
 const CRAB_KAMIKAZE_BANDS: ReadonlyArray<readonly [number, number]> = [
-  [50, 32],
-  [35, 24],
-  [20, 16],
+  [43.75, 32],
+  [30.625, 24],
+  [17.5, 16],
 ];
 const CRAB_KAMIKAZE_EXPLODE_COLOR = 0xff5a2a;
 

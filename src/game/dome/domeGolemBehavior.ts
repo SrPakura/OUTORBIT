@@ -192,7 +192,7 @@ export const GOLEM_PUNCH_RECOVER_SEC = 1.0; // Inercia posterior.
 export const GOLEM_PUNCH_REACH = 4.6;
 /** Radio de impacto del puñetazo contra el cuerpo de Nyx (m). */
 export const GOLEM_PUNCH_HIT_RADIUS = 3.8;
-export const GOLEM_PUNCH_DAMAGE = 16;
+export const GOLEM_PUNCH_DAMAGE = 14;
 export const GOLEM_PUNCH_PUSH = 24.0;
 /** Todo slab con centro a <8 m del punto de impacto se destroza. */
 export const GOLEM_SLAB_BREAK_RADIUS = 8.0;
@@ -216,9 +216,9 @@ export const GOLEM_THICK_AIM_TURN_RATE = 0.9;
 /** Techo de duración de cada carga (s). */
 export const GOLEM_THIN_MAX_SEC = 2.2;
 export const GOLEM_THICK_MAX_SEC = 2.6;
-export const GOLEM_THIN_DAMAGE = 12;
+export const GOLEM_THIN_DAMAGE = 10.5;
 export const GOLEM_THIN_PUSH = 20.0;
-export const GOLEM_THICK_DAMAGE = 18;
+export const GOLEM_THICK_DAMAGE = 15.75;
 export const GOLEM_THICK_PUSH = 26.0;
 /** Contacto del cuerpo en carga contra Nyx (padding sobre el radius). */
 const GOLEM_CHARGE_CONTACT_PADDING = 1.5;

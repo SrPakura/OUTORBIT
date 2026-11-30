@@ -18,7 +18,7 @@ const NECROZ_DEF_SPIKE_RANGE = 22.0;
 const NECROZ_DEF_RUSH_RANGE = 34.0;
 const NECROZ_DEF_IMPATIENCE_SEC = 10.0;
 const NECROZ_DEF_RELUCTANCE_DELAY_SEC = 0.25;
-const NECROZ_DEF_SPIKE_DAMAGE = 12;
+const NECROZ_DEF_SPIKE_DAMAGE = 10.5;
 const NECROZ_DEF_SPIKE_PUSH = 24;
 
 // Esfera Blanca exterior (80–88.6 m): pirámides de 75 m de altura.
@@ -31,7 +31,7 @@ const DOME_SPIKE_POOL_SIZE = 32;
 const DOME_SPIKE_BASE_HALF = 5.4;
 const DOME_SPIKE_PAIR_DELAY_SEC = 0.9;
 const DOME_SPIKE_WAVE_INTERVAL_SEC = 2.8;
-const DOME_SPIKE_DAMAGE = 10;
+const DOME_SPIKE_DAMAGE = 8.75;
 const DOME_SPIKE_PUSH = 22;
 
 // Púas teledirigidas (rastro a 5 m/s con 1.0 m de separación mínima).

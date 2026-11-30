@@ -193,8 +193,8 @@ const KICK_RECOVER_BRAKE = 4.2; // exp(-4.2*dt): frena hasta casi 0
 const KICK_RECOVER_MAX_TIME_PER_FLIP = 0.9; // seguridad anti-atasco por flip
 
 // --- Economía de Edén
-const EDEN_MOVE_DRAIN = 1.5;
-const EDEN_DASH_COST = 4.5;
+const EDEN_MOVE_DRAIN = 1.0;
+const EDEN_DASH_COST = 4.0;
 const EDEN_ATTACK_DRAIN = 3.0;
 const EDEN_IDLE_REGEN_FRAC = 0.01; // 1% de maxEden por segundo
 /** Por debajo de este Edén en 0G, Nyx nada físicamente sin gastar Edén. */

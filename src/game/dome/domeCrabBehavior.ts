@@ -56,7 +56,7 @@ const CRAB_FLIGHT_WOBBLE_SPEED = 2.7; // Frecuencia del guiñeo de vuelo (rad/s)
 export type CrabAttackState = 'idle' | 'laser_aim' | 'laser_fire' | 'burst' | 'kamikaze_prime';
 
 // --- Ataque 1: Rayo Láser Continuo (Nyx NO está en el suelo del cangrejo) ---
-export const CRAB_LASER_DPS = 20.0; // 20*dt continuos a Nyx y a cualquier enemigo.
+export const CRAB_LASER_DPS = 17.5; // 17.5*dt continuos a Nyx y a cualquier enemigo.
 // Tope de enganche del láser: 500 m deja el haz cubrir la cúpula entera
 // (la longitud real del haz la corta el cruce de la esfera de la Barrera
 // Blanca o el primer slab en raycastCrabLaser).
@@ -83,7 +83,7 @@ const CRAB_BURST_TELEGRAPH_SEC = 0.25; // Chispazo en las 3 pinzas del cañón.
 const CRAB_BURST_SHOT_INTERVAL = 0.10; // Separación entre los 3 disparos (s).
 const CRAB_BURST_TOTAL_SEC = CRAB_BURST_TELEGRAPH_SEC + 2 * CRAB_BURST_SHOT_INTERVAL;
 const CRAB_BURST_SHOT_SPEED = 36.0; // Proyectiles rectos, sin homing en vuelo.
-const CRAB_BURST_SHOT_DAMAGE = 2; // 2 HP por disparo (6 HP máx.), parryables.
+const CRAB_BURST_SHOT_DAMAGE = 1.75; // 1.75 HP por disparo (5.25 HP máx.), parryables.
 const CRAB_BURST_COOLDOWN = 3.0;
 
 // --- Ataque 3: Protocolo Kamikaze (dist <= 5 m) ---
