@@ -233,7 +233,7 @@ export function startDomeGameLoop(params: DomeGameLoopParams): () => void {
   // detonación kamikaze): suelta la EXP restante (25 % en la autoinmolación)
   // y contabiliza la kill igual que una patada de Nyx.
   waveMgr.onInternalKill = (enemy) => {
-    pickups.spawnFromEnemy(enemy.position, enemy.entity.expValue, 13.5);
+    pickups.spawnFromEnemy(enemy.position, enemy.entity.expValue, 18);
     runTracker.recordKill({
       isElite: enemy.entity.isElite,
       isBoss: enemy.entity.isBoss,
@@ -269,10 +269,12 @@ export function startDomeGameLoop(params: DomeGameLoopParams): () => void {
   // depender del pointer lock, para poder jugar con mando y ratón libre.
   const gamepad = new GamepadInput(settingsRef.current);
 
+  let elapsed = 0;
+
   const applyFloorMode = (mode: WaveFloorMode) => {
     if (mode === 'basic') {
-      // Suelos básicos reducidos un 30%: antes 5..10, ahora 4..7.
-      floatingSlabs.setTargetCount(4 + Math.floor(Math.random() * 4));
+      // Suelos básicos progresivos con el tiempo: empieza en 3 y sube hasta 5.
+      floatingSlabs.setTargetCount(Math.min(5, 3 + Math.floor(elapsed / 90)));
       sphereTiles.setMode('none');
     } else if (mode === 'miniboss') {
       floatingSlabs.setTargetCount(0);
@@ -522,7 +524,7 @@ export function startDomeGameLoop(params: DomeGameLoopParams): () => void {
     // antes de llegar aquí: la idempotencia la marca killEnemy (true sólo la
     // primera vez), no el flag de vida.
     if (!waveMgr.killEnemy(enemy)) return;
-    pickups.spawnFromEnemy(enemy.position, enemy.entity.expValue, 13.5);
+    pickups.spawnFromEnemy(enemy.position, enemy.entity.expValue, 18);
     runTracker.recordKill({
       isElite: enemy.entity.isElite,
       isBoss: enemy.entity.isBoss,
@@ -1234,7 +1236,6 @@ export function startDomeGameLoop(params: DomeGameLoopParams): () => void {
   window.addEventListener('resize', onResize);
 
   let last = performance.now();
-  let elapsed = 0;
   let hudTimer = 0;
   let raf = 0;
   let gameOverTriggered = false;
